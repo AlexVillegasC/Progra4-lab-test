@@ -2,6 +2,7 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
+import SaludoAlex from './Components/SaludoAlex'
 import './App.css'
 
 function App() {
@@ -28,6 +29,8 @@ function App() {
           Count is {count}
         </button>
       </section>
+
+      <SaludoAlex />
 
       <div className="ticks"></div>
 
